@@ -1,0 +1,13 @@
+# Blueprint deploy backend len Render (New > Blueprint > chon repo nay)
+services:
+  - type: web
+    name: matchnhac-server
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET
+        generateValue: true

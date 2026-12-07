@@ -1,0 +1,8 @@
+{
+  "name": "matchnhac-server",
+  "version": "2.0.0",
+  "description": "MatchNhac backend - dang nhap that + Cung nghe 1vs1 (khong can thu vien ngoai)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

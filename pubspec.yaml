@@ -1,0 +1,20 @@
+name: matchnhac
+description: MatchNhac - MXH ghep doi bang nhac, Cung nghe 1vs1
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.1
+  just_audio: ^0.9.36
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+flutter:
+  uses-material-design: true
